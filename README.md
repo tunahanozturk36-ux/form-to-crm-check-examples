@@ -10,9 +10,11 @@ No account or download required. Select **See corrected example** to switch from
 
 [Türkçe örneği aç](https://yerinhazir-crm-check.tunahanozturk36.chatgpt.site/?demo=swap&src=github&lang=tr)
 
+[How to test lead routing across multiple CRM locations](https://yerinhazir-crm-check.tunahanozturk36.chatgpt.site/lead-routing-test) · [Türkçe rehber](https://yerinhazir-crm-check.tunahanozturk36.chatgpt.site/crm-subeleri)
+
 ## Reproduce with CSV files
 
-1. Download this repository with **Code → Download ZIP** and extract the files.
+1. Download this repository with **Code → Download ZIP** and extract the files. On a phone, you can also [open the test guide and download the sample CSVs individually](https://yerinhazir-crm-check.tunahanozturk36.chatgpt.site/lead-routing-test).
 2. In the checker, choose **Check my CSVs**. Select `01-form.csv` for the form and `02-crm-swapped.csv` for the CRM. Confirm the time window, test IDs and row format. Compare the lists.
 3. Check the destinations for T01 and T02. North (N) and East (E) received each other's enquiries. South (S) is correct.
 4. Keep the form file. Try each remaining CRM file separately. The aligned sample intentionally matches the source. For this simulation only, acknowledge the identical lists. When testing your own system, confirm only after verifying that you exported the CRM data independently. The extra copy case is why a perfect match count alone cannot prove delivery.
