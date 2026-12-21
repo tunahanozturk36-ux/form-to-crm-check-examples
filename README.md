@@ -4,14 +4,18 @@ Three enquiries. Three CRM rows. One row per branch. **Two enquiries still reach
 
 These fictional CSV files let an agency reproduce a routing mistake without connecting a CRM or sharing customer records.
 
-[Open the free English / Turkish checker](https://yerinhazir-crm-check.tunahanozturk36.chatgpt.site/)
+[Try this three-branch example in your browser](https://yerinhazir-crm-check.tunahanozturk36.chatgpt.site/?demo=swap&src=github)
 
-## Try it
+No account or download required. Select **See corrected example** to switch from 1/3 to 3/3. The button changes the fictional data. It does not edit a live CRM.
+
+[Türkçe örneği aç](https://yerinhazir-crm-check.tunahanozturk36.chatgpt.site/?demo=swap&src=github&lang=tr)
+
+## Reproduce with CSV files
 
 1. Download this repository with **Code → Download ZIP** and extract the files.
-2. In the checker, choose **Check my CSVs**. Select `01-form.csv` for the form and `02-crm-swapped.csv` for the CRM. Confirm that the files contain only test codes. Compare the lists.
+2. In the checker, choose **Check my CSVs**. Select `01-form.csv` for the form and `02-crm-swapped.csv` for the CRM. Confirm the time window, test IDs and row format. Compare the lists.
 3. Check the destinations for T01 and T02. North (N) and East (E) received each other's enquiries. South (S) is correct.
-4. Keep the form file. Try each remaining CRM file separately. The extra copy case is why a perfect match count alone cannot prove delivery.
+4. Keep the form file. Try each remaining CRM file separately. The aligned sample intentionally matches the source. For this simulation only, acknowledge the identical lists. When testing your own system, confirm only after verifying that you exported the CRM data independently. The extra copy case is why a perfect match count alone cannot prove delivery.
 
 | CRM file | Once at the intended site | What to look for |
 | --- | --- | --- |
